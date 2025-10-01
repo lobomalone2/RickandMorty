@@ -1,0 +1,174 @@
+/* style.css */
+
+/* Definição das cores e fontes da identidade visual */
+:root {
+    --bg-color: #0d1117;
+    --card-bg-color: #161b22;
+    --text-color: #f1f1f1;
+    --highlight-green: #04d975;
+    --highlight-purple: #9063ff;
+    --border-color: #30363d;
+}
+
+/* Importando a fonte 'Creepster' do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Roboto:wght@400;700&display=swap');
+
+/* Estilos gerais */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    border-bottom: 2px solid var(--highlight-green);
+    width: 100%;
+    max-width: 800px;
+}
+
+header h1 {
+    font-family: 'Creepster', cursive;
+    font-size: 3rem;
+    color: var(--highlight-green);
+    text-shadow: 0 0 10px var(--highlight-green);
+}
+
+header p {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--text-color);
+}
+
+main {
+    width: 100%;
+    max-width: 800px;
+    background-color: var(--card-bg-color);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid var(--border-color);
+}
+
+/* Formulário de Busca */
+form {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#characterId {
+    width: 100%;
+    max-width: 200px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid var(--highlight-green);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-size: 1rem;
+    text-align: center;
+    box-shadow: 0 0 5px rgba(4, 217, 117, 0.5);
+}
+
+#botao {
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--highlight-green);
+    color: var(--bg-color);
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#botao:hover {
+    background-color: #03a054;
+    transform: translateY(-2px);
+}
+
+/* Elementos de Exibição */
+#img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid var(--highlight-purple);
+    box-shadow: 0 0 15px var(--highlight-purple);
+    margin-top: 20px;
+    object-fit: cover;
+}
+
+#characterDetails {
+    background-color: var(--card-bg-color);
+    padding: 20px;
+    border-radius: 10px;
+    width: 100%;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#characterName {
+    font-size: 2rem;
+    color: var(--highlight-green);
+    text-align: center;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+#characterDetails p {
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+#characterDetails p strong {
+    color: var(--highlight-purple);
+}
+
+#characterDetails h3 {
+    font-size: 1.5rem;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    text-align: center;
+    color: var(--highlight-green);
+}
+
+#episodeList {
+    list-style-type: none;
+    padding-left: 0;
+    text-align: left;
+}
+
+#episodeList li {
+    background-color: var(--bg-color);
+    padding: 10px 15px;
+    border-left: 4px solid var(--highlight-purple);
+    margin-bottom: 8px;
+    border-radius: 5px;
+    transition: transform 0.2s ease;
+}
+
+#episodeList li:hover {
+    transform: translateX(5px);
+}
+
+#message {
+    text-align: center;
+    font-size: 1.2rem;
+    color: var(--highlight-green);
+    font-weight: bold;
+}
